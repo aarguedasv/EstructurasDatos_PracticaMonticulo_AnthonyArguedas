@@ -1,4 +1,13 @@
-# Compiled class file
+# Mac
+.DS_Store
+
+# IntelliJ
+.idea/
+*.iml
+
+# Compilados
+out/
+*.class# Compiled class file
 *.class
 
 # Log file
